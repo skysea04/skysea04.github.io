@@ -86,7 +86,8 @@
   }
   @media print {
     :root { --bg: #fff; --text: #000; --muted: #555; --chip: #f1f1f1; }
-    main { padding: 0; max-width: none; }
+    @page { size: A4; margin: 0; }
+    main { padding: 12mm 15mm; max-width: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     section { margin-top: 24px; }
     .job { break-inside: avoid; margin-bottom: 18px; }
     .no-print { display: none; }
