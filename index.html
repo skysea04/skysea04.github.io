@@ -87,9 +87,16 @@
   @media print {
     :root { --bg: #fff; --text: #000; --muted: #555; --chip: #f1f1f1; }
     @page { size: A4; margin: 0; }
-    main { padding: 12mm 15mm; max-width: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-    section { margin-top: 24px; }
-    .job { break-inside: avoid; margin-bottom: 18px; }
+    html, body { font-size: 14.5px; }
+    body { line-height: 1.38; }
+    main { padding: 10mm 15mm; max-width: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    header .role { margin: 2px 0 6px; }
+    section { margin-top: 16px; }
+    h2 { margin-bottom: 10px; padding-bottom: 4px; }
+    ul { margin-top: 4px; }
+    li { margin: 2px 0; }
+    .skills { row-gap: 6px; }
+    .job { break-inside: avoid; margin-bottom: 10px; }
     .no-print { display: none; }
     }
 </style>
